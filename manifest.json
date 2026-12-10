@@ -1,14 +1,14 @@
 {
  "apps": {
   "mybooksworld-pc": {
-   "build": 34,
-   "version": "actualizarea 34",
-   "notes": "Actualizarea 34: la repornire programul nou așteaptă să se închidă cel vechi",
-   "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/mybooksworld-pc-34/MyBooksWorld_Setup_34.exe",
-   "sha256": "ef8abb08af9f9d79d0fc7392a8c0c63b78e3421b0797849d7c0d13a7e9005ade",
-   "size": 24380167,
+   "build": 35,
+   "version": "actualizarea 35",
+   "notes": "Actualizarea 35: dispozitivele cu acces fără dubluri; jurnalul conectărilor ascuns sub buton",
+   "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/mybooksworld-pc-35/MyBooksWorld_Setup_35.exe",
+   "sha256": "1aa4cb518b7a17313dacb39bb54b4391224fa75c2b076f7a92c2ee0332588607",
+   "size": 24382748,
    "date": "2026-12-10",
-   "file": "MyBooksWorld_Setup_34.exe"
+   "file": "MyBooksWorld_Setup_35.exe"
   },
   "mybooksworld-android": {
    "build": 21,
