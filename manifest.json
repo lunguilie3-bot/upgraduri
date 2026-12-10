@@ -3,7 +3,7 @@
   "mybooksworld-pc": {
    "build": 30,
    "version": "actualizarea 30",
-   "notes": "build: Node 22, oprire la prima eroare\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_013bCUfEtcuQD6imJxeGiBJr",
+   "notes": "Prima versiune cu instalator: My Books World ca program obișnuit pe calculator.\n• se actualizează singur (Instalează / Amână)\n• mapa „Se pot citi” și verificarea bibliotecii\n• cod QR pentru telefon, sincronizare mai sigură",
    "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/mybooksworld-pc-30/MyBooksWorld_Setup_30.exe",
    "sha256": "96d15e0e43e44d846ca7b3d9723c934b7fd5c7171ab728a1a9c9261481224291",
    "size": 24374642,

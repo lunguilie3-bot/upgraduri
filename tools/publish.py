@@ -43,7 +43,9 @@ def main(app, build, version, path):
     sha = hashlib.sha256(data).hexdigest()
     name = os.path.basename(path)
     tag = f"{app}-{build}"
-    notes = (os.environ.get("NOTES") or "").strip()[:1500]
+    # what is new: the text given by hand, or the commit message without its technical lines
+    notes = "\n".join(l for l in (os.environ.get("NOTES") or "").splitlines()
+                      if not l.lower().startswith(("co-authored-by", "claude-session", "signed-off-by"))).strip()[:1500]
     old = gh("GET", f"/releases/tags/{urllib.parse.quote(tag)}")
     if old:  # the same build again: replaced
         gh("DELETE", f"/releases/{old['id']}")
