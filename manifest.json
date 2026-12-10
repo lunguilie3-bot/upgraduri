@@ -1,14 +1,14 @@
 {
  "apps": {
   "mybooksworld-pc": {
-   "build": 35,
-   "version": "actualizarea 35",
-   "notes": "Actualizarea 35: dispozitivele cu acces fără dubluri; jurnalul conectărilor ascuns sub buton",
-   "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/mybooksworld-pc-35/MyBooksWorld_Setup_35.exe",
-   "sha256": "1aa4cb518b7a17313dacb39bb54b4391224fa75c2b076f7a92c2ee0332588607",
-   "size": 24382748,
+   "build": 36,
+   "version": "actualizarea 36",
+   "notes": "Actualizarea 36: serverul trimite biblioteca în bucăți de cel mult 2 MB (telefonul nou nu mai renunță)",
+   "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/mybooksworld-pc-36/MyBooksWorld_Setup_36.exe",
+   "sha256": "3d904d5fee21a01d14faed0849163b94954423abf6ac13d8901b9c67e94c8530",
+   "size": 24385033,
    "date": "2026-12-10",
-   "file": "MyBooksWorld_Setup_35.exe"
+   "file": "MyBooksWorld_Setup_36.exe"
   },
   "mybooksworld-android": {
    "build": 21,
