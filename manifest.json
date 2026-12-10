@@ -1,14 +1,14 @@
 {
  "apps": {
   "mybooksworld-pc": {
-   "build": 30,
-   "version": "actualizarea 30",
-   "notes": "Prima versiune cu instalator: My Books World ca program obișnuit pe calculator.\n• se actualizează singur (Instalează / Amână)\n• mapa „Se pot citi” și verificarea bibliotecii\n• cod QR pentru telefon, sincronizare mai sigură",
-   "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/mybooksworld-pc-30/MyBooksWorld_Setup_30.exe",
-   "sha256": "96d15e0e43e44d846ca7b3d9723c934b7fd5c7171ab728a1a9c9261481224291",
-   "size": 24374642,
+   "build": 31,
+   "version": "actualizarea 31",
+   "notes": "Actualizarea 31: biblioteca veche se găsește oriunde pe Desktop (buton „Ia biblioteca de aici”); buton ca telefoanele să se poată conecta (Windows Firewall); jurnal de erori",
+   "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/mybooksworld-pc-31/MyBooksWorld_Setup_31.exe",
+   "sha256": "0bfa089d97a234f342f458f80640d5f076d531ecff810c9d86cbb2c542d935a1",
+   "size": 24379855,
    "date": "2026-12-10",
-   "file": "MyBooksWorld_Setup_30.exe"
+   "file": "MyBooksWorld_Setup_31.exe"
   },
   "mybooksworld-android": {
    "build": 20,
