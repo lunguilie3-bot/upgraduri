@@ -11,14 +11,14 @@
    "file": "MyBooksWorld_Setup_34.exe"
   },
   "mybooksworld-android": {
-   "build": 20,
-   "version": "1.8.1.20",
-   "notes": "Telefon: publicare în upgraduri (notele fără liniile tehnice)",
-   "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/mybooksworld-android-20/MyBooksWorld_20.apk",
-   "sha256": "69e3ed332ec611f856e5d4dbe039b2419822be1dd21984029c2d65b44f500f80",
-   "size": 30724065,
+   "build": 21,
+   "version": "1.8.2.21",
+   "notes": "Scanare: camera principală (nu teleobiectivul), zoom minim, imaginea întreagă",
+   "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/mybooksworld-android-21/MyBooksWorld_21.apk",
+   "sha256": "887ba3f0cf3eb7953508cf481ffd2843751266d146edc7cdd6dd8dc2bfbaa214",
+   "size": 30724489,
    "date": "2026-12-10",
-   "file": "MyBooksWorld_20.apk"
+   "file": "MyBooksWorld_21.apk"
   }
  }
 }
