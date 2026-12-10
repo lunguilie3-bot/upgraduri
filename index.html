@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Descărcări – My Books World · UA Docs</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<style>
+  :root { --gold: #c9a24a; --ink: #efe3c8; --bg: #140c1a; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: radial-gradient(circle at 30% 0%, #2a1733, var(--bg) 60%); color: var(--ink); font-family: Georgia, "Times New Roman", serif; min-height: 100vh; }
+  main { max-width: 860px; margin: 0 auto; padding: 32px 20px 60px; }
+  h1 { font-weight: normal; letter-spacing: .04em; color: #f3dca0; margin: 0 0 6px; font-size: 32px; }
+  .sub { opacity: .7; margin-bottom: 28px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+  .card { border: 1px solid rgba(201,162,74,.45); background: rgba(0,0,0,.25); padding: 18px; border-radius: 6px; }
+  .card h2 { margin: 0 0 4px; font-size: 21px; font-weight: normal; color: #f3dca0; }
+  .meta { font-size: 13px; opacity: .65; margin-bottom: 12px; }
+  .notes { font-size: 14px; opacity: .85; white-space: pre-line; margin: 8px 0 12px; max-height: 120px; overflow: auto; }
+  a.btn { display: inline-block; padding: 10px 18px; border: 1px solid var(--gold); color: #1a1020; background: var(--gold); text-decoration: none; border-radius: 4px; font-size: 16px; }
+  .none { opacity: .5; font-style: italic; }
+  .qr { display: flex; gap: 22px; align-items: center; margin: 34px 0 10px; flex-wrap: wrap; }
+  .qr #q { background: #fff; padding: 10px; border-radius: 6px; }
+  .help { font-size: 14px; opacity: .8; line-height: 1.55; }
+  .help b { color: #f3dca0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Descărcări</h1>
+  <div class="sub">My Books World · UA Docs – mereu ultima versiune</div>
+  <div class="grid" id="apps"></div>
+
+  <div class="qr">
+    <div id="q"></div>
+    <div class="help">
+      <b>Pe telefon:</b> scanați codul cu camera și apăsați „Android”.<br>
+      Telefonul poate cere o dată voie să instaleze aplicații din browser – permiteți.<br><br>
+      <b>Pe calculator:</b> deschideți această pagină și apăsați „Windows”. Dacă Windows arată
+      „Windows a protejat PC-ul”: <i>Mai multe informații → Rulează oricum</i>.<br>
+      Datele rămân la reinstalare; după instalare programele se actualizează singure.
+    </div>
+  </div>
+</main>
+<script>
+const APPS = [
+  ["mybooksworld-pc", "My Books World", "Windows"],
+  ["mybooksworld-android", "My Books World", "Android"],
+  ["uadocs-pc", "UA Docs", "Windows"],
+  ["uadocs-android", "UA Docs", "Android"],
+];
+const mb = (n) => n ? (n / 1048576).toFixed(1) + " MB" : "";
+fetch("manifest.json?t=" + Date.now()).then((r) => r.json()).then((m) => {
+  const box = document.getElementById("apps");
+  const isAndroid = /android/i.test(navigator.userAgent);
+  const list = APPS.slice().sort((a, b) => (isAndroid ? (b[2] === "Android") - (a[2] === "Android") : (b[2] === "Windows") - (a[2] === "Windows")));
+  for (const [key, name, os] of list) {
+    const a = (m.apps || {})[key];
+    const c = document.createElement("div");
+    c.className = "card";
+    c.innerHTML = `<h2>${name}</h2><div class="meta">${os === "Android" ? "📱" : "💻"} ${os}${a ? ` · ${a.version} · ${a.date} · ${mb(a.size)}` : ""}</div>` +
+      (a ? `${a.notes ? `<div class="notes"></div>` : ""}<a class="btn" href="${a.url}">⬇ Descarcă pentru ${os}</a>` : `<div class="none">încă nepublicat</div>`);
+    if (a && a.notes) c.querySelector(".notes").textContent = a.notes;
+    box.appendChild(c);
+  }
+}).catch(() => { document.getElementById("apps").innerHTML = '<div class="none">Lista nu s-a încărcat – reîncercați.</div>'; });
+new QRCode(document.getElementById("q"), { text: location.href.split("?")[0].split("#")[0], width: 170, height: 170 });
+</script>
+</body>
+</html>
