@@ -9,6 +9,16 @@
    "size": 24374642,
    "date": "2026-12-10",
    "file": "MyBooksWorld_Setup_30.exe"
+  },
+  "mybooksworld-android": {
+   "build": 20,
+   "version": "1.8.1.20",
+   "notes": "Telefon: publicare în upgraduri (notele fără liniile tehnice)",
+   "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/mybooksworld-android-20/MyBooksWorld_20.apk",
+   "sha256": "69e3ed332ec611f856e5d4dbe039b2419822be1dd21984029c2d65b44f500f80",
+   "size": 30724065,
+   "date": "2026-12-10",
+   "file": "MyBooksWorld_20.apk"
   }
  }
 }
