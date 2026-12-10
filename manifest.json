@@ -1,14 +1,14 @@
 {
  "apps": {
   "mybooksworld-pc": {
-   "build": 33,
-   "version": "actualizarea 33",
-   "notes": "Actualizarea 33: bifa „Acesta este PC-ul de acasă” – serverul pornește și adresele (Wi-Fi, Tailscale) se completează singure",
-   "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/mybooksworld-pc-33/MyBooksWorld_Setup_33.exe",
-   "sha256": "e5ac7de45a9413d3ce1db444b5ee5cf1b0718bd67b1d8acb9b39dd49e17ed8a8",
-   "size": 24383761,
+   "build": 34,
+   "version": "actualizarea 34",
+   "notes": "Actualizarea 34: la repornire programul nou așteaptă să se închidă cel vechi",
+   "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/mybooksworld-pc-34/MyBooksWorld_Setup_34.exe",
+   "sha256": "ef8abb08af9f9d79d0fc7392a8c0c63b78e3421b0797849d7c0d13a7e9005ade",
+   "size": 24380167,
    "date": "2026-12-10",
-   "file": "MyBooksWorld_Setup_33.exe"
+   "file": "MyBooksWorld_Setup_34.exe"
   },
   "mybooksworld-android": {
    "build": 20,
