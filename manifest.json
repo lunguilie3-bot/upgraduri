@@ -1,14 +1,14 @@
 {
  "apps": {
   "mybooksworld-pc": {
-   "build": 31,
-   "version": "actualizarea 31",
-   "notes": "Actualizarea 31: biblioteca veche se găsește oriunde pe Desktop (buton „Ia biblioteca de aici”); buton ca telefoanele să se poată conecta (Windows Firewall); jurnal de erori",
-   "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/mybooksworld-pc-31/MyBooksWorld_Setup_31.exe",
-   "sha256": "0bfa089d97a234f342f458f80640d5f076d531ecff810c9d86cbb2c542d935a1",
-   "size": 24379855,
+   "build": 32,
+   "version": "actualizarea 32",
+   "notes": "Actualizarea 32: „Ia biblioteca de aici” copiază la repornire (Windows ținea fișierele ocupate)",
+   "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/mybooksworld-pc-32/MyBooksWorld_Setup_32.exe",
+   "sha256": "4b515d0c41c1dafe1c720ec398ceed22c4eeeb1f52f0a53091cc910e77c7a561",
+   "size": 24375254,
    "date": "2026-12-10",
-   "file": "MyBooksWorld_Setup_31.exe"
+   "file": "MyBooksWorld_Setup_32.exe"
   },
   "mybooksworld-android": {
    "build": 20,
