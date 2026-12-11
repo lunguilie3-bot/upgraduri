@@ -1,14 +1,14 @@
 {
  "apps": {
   "mybooksworld-pc": {
-   "build": 36,
-   "version": "actualizarea 36",
-   "notes": "Actualizarea 36: serverul trimite biblioteca în bucăți de cel mult 2 MB (telefonul nou nu mai renunță)",
-   "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/mybooksworld-pc-36/MyBooksWorld_Setup_36.exe",
-   "sha256": "3d904d5fee21a01d14faed0849163b94954423abf6ac13d8901b9c67e94c8530",
-   "size": 24385033,
-   "date": "2026-12-10",
-   "file": "MyBooksWorld_Setup_36.exe"
+   "build": 37,
+   "version": "actualizarea 37",
+   "notes": "Actualizarea 37: dacă portul 8765 e ocupat de alt program (UA Docs), biblioteca spune ce e de făcut în loc de o pagină goală",
+   "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/mybooksworld-pc-37/MyBooksWorld_Setup_37.exe",
+   "sha256": "3f29086cbf843ba4dbfa99ff016250268dd49be714f20d9287cebe8ea39cfe83",
+   "size": 24384189,
+   "date": "2026-12-11",
+   "file": "MyBooksWorld_Setup_37.exe"
   },
   "mybooksworld-android": {
    "build": 21,
