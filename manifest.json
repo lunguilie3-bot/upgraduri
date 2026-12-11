@@ -29,6 +29,16 @@
    "size": 61685392,
    "date": "2026-12-11",
    "file": "Setup_UA_Docs_v5.9.4_public.exe"
+  },
+  "uadocs-android": {
+   "build": 5910,
+   "version": "5.9.5.10",
+   "notes": "Merge pull request #1 from lunguilie3-bot/v5.9.4\n\nUA Docs 5.9.4: actualizare din aplicație și publicare în upgraduri",
+   "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/uadocs-android-5910/UA_Docs_10.apk",
+   "sha256": "82ef8cbcb87db8fe7523059edfcd7211f5fa4f7a56af8e2346ba34df26c1615a",
+   "size": 4575200,
+   "date": "2026-12-11",
+   "file": "UA_Docs_10.apk"
   }
  }
 }
