@@ -19,6 +19,16 @@
    "size": 30724489,
    "date": "2026-12-10",
    "file": "MyBooksWorld_21.apk"
+  },
+  "uadocs-pc": {
+   "build": 594,
+   "version": "v5.9.4",
+   "notes": "v5.9.4: actualizare automata, aplicatia de telefon cu cod QR, sincronizare in loturi mici, voce mai rapida, permisiune Windows Firewall.",
+   "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/uadocs-pc-594/Setup_UA_Docs_v5.9.4_public.exe",
+   "sha256": "a0bb35730437009ce50282834c34fb3ffd53149ab1ab89904ad03e237e6a4c4e",
+   "size": 61683451,
+   "date": "2026-12-11",
+   "file": "Setup_UA_Docs_v5.9.4_public.exe"
   }
  }
 }
