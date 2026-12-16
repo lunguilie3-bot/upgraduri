@@ -43,10 +43,10 @@
   "etape-pc": {
    "build": 400,
    "version": "v0.4.0",
-   "notes": "v0.4.0: rubrica noua Deserviciu tehnic (rapoarte acoperire schimburi: loc vacant, concediu, boala) cu PDF, totaluri pe persoane si import din Raport Acoperiri.xlsx.",
+   "notes": "v0.4.0: rubrica noua Deserviciu tehnic: rapoarte acoperire (loc vacant, concediu, boala) cu PDF, citire automata din graficul scanat, totaluri pe persoane, import din Raport Acoperiri.xlsx.",
    "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/etape-pc-400/Setup_Etape_v0.4.0.exe",
-   "sha256": "77936aa04008ac690e70db4406574f90765eb70daffd75fa52277101b6e8ebf2",
-   "size": 47878626,
+   "sha256": "3822d315cccb2b257a52adc27b17459d4bfdc143f61d8eb7d442f842767e1880",
+   "size": 87506365,
    "date": "2026-12-16",
    "file": "Setup_Etape_v0.4.0.exe"
   }
