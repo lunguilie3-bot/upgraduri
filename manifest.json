@@ -41,14 +41,14 @@
    "file": "UA_Docs_12.apk"
   },
   "etape-pc": {
-   "build": 300,
-   "version": "v0.3.0",
-   "notes": "v0.3.0: actualizare automata (Versiune noua - Instaleaza / Amana); instalator pentru alte PC-uri; devizele se cauta si in subfoldere.",
-   "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/etape-pc-300/Setup_Etape_v0.3.0.exe",
-   "sha256": "2057abcf5dea4228b842a7fc29cc4dd519c2a206dbf9846ece713616569fe15b",
-   "size": 47834342,
+   "build": 400,
+   "version": "v0.4.0",
+   "notes": "v0.4.0: rubrica noua Deserviciu tehnic (rapoarte acoperire schimburi: loc vacant, concediu, boala) cu PDF, totaluri pe persoane si import din Raport Acoperiri.xlsx.",
+   "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/etape-pc-400/Setup_Etape_v0.4.0.exe",
+   "sha256": "77936aa04008ac690e70db4406574f90765eb70daffd75fa52277101b6e8ebf2",
+   "size": 47878626,
    "date": "2026-12-16",
-   "file": "Setup_Etape_v0.3.0.exe"
+   "file": "Setup_Etape_v0.4.0.exe"
   }
  }
 }
