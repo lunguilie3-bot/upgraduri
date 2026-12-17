@@ -41,14 +41,14 @@
    "file": "UA_Docs_12.apk"
   },
   "etape-pc": {
-   "build": 402,
-   "version": "v0.4.2",
-   "notes": "v0.4.2: citirea actelor vechi pentru raport nu mai blocheaza programul (PDF-urile se citesc separat, cu limita de timp).",
-   "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/etape-pc-402/Setup_Etape_v0.4.2.exe",
-   "sha256": "db770cc6bc408dee9eb409e63e3202f26487db18c939abe14fac3bcf9836f6e5",
-   "size": 87547967,
+   "build": 403,
+   "version": "v0.4.3",
+   "notes": "v0.4.3: actele care blocheaza citirea sunt sarite dupa 15 secunde (proces separat), programul nu mai ramane blocat.",
+   "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/etape-pc-403/Setup_Etape_v0.4.3.exe",
+   "sha256": "9a06e3b3e41bd953642b3cbabb2970f903998667fb0c17555f0d55533340eca7",
+   "size": 87548596,
    "date": "2026-12-17",
-   "file": "Setup_Etape_v0.4.2.exe"
+   "file": "Setup_Etape_v0.4.3.exe"
   }
  }
 }
