@@ -41,14 +41,14 @@
    "file": "UA_Docs_12.apk"
   },
   "etape-pc": {
-   "build": 408,
-   "version": "v0.4.8",
-   "notes": "v0.4.8: deserviciu - tarif in lei intregi, leii ramasi se impart oamenilor (total exact 8100); fereastra noua Sume pe oameni (pe luna, din toate rapoartele).",
-   "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/etape-pc-408/Setup_Etape_v0.4.8.exe",
-   "sha256": "d093fb6da2cfbd30488d1a2fb9014813ad9ce4a3f30039c1e5087c33e8d7eadb",
-   "size": 87556727,
+   "build": 500,
+   "version": "v0.5.0",
+   "notes": "v0.5.0: raport montaj incape pe A4 (fara randuri goale, semnaturi si antet pe fiecare foaie, luna si nr. raportului in text); sume: intocmire nu primeste nimeni; deserviciu pe luni pliabile, max 3 rapoarte, tiparire luna intreaga, mapa cu grafice scanate cu anunt la fisier nou; campuri dezactivate lizibile.",
+   "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/etape-pc-500/Setup_Etape_v0.5.0.exe",
+   "sha256": "f65ee0c1eb45ff55502748fd1ecf98f4893a9310663632de35711da45c72bbdc",
+   "size": 87593761,
    "date": "2026-12-17",
-   "file": "Setup_Etape_v0.4.8.exe"
+   "file": "Setup_Etape_v0.5.0.exe"
   }
  }
 }
