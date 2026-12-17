@@ -41,14 +41,14 @@
    "file": "UA_Docs_12.apk"
   },
   "etape-pc": {
-   "build": 405,
-   "version": "v0.4.5",
-   "notes": "v0.4.5: graficul scanat - luna se recunoaste din antet (weekenduri si sarbatori), 24/14 ore corecte; avertizare la patrat rosu/negru nepotrivit.",
-   "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/etape-pc-405/Setup_Etape_v0.4.5.exe",
-   "sha256": "1b43bf0f9aa3f8abceb34e38a2abfcdd1fee7fa2898c0caa943db2376677921a",
-   "size": 87552721,
+   "build": 406,
+   "version": "v0.4.6",
+   "notes": "v0.4.6: grafic scanat - schimburile intre titular si alt om (ex. Covaci 19 cu 20), perioada concediului din prima zi de serviciu, motiv CP / F / B.",
+   "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/etape-pc-406/Setup_Etape_v0.4.6.exe",
+   "sha256": "11d9bed3e559359361a3e0dec7a0ba1d88390ff4f279aa9eb348efbf4538b9ac",
+   "size": 87558991,
    "date": "2026-12-17",
-   "file": "Setup_Etape_v0.4.5.exe"
+   "file": "Setup_Etape_v0.4.6.exe"
   }
  }
 }
