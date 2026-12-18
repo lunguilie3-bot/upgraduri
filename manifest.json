@@ -41,14 +41,14 @@
    "file": "UA_Docs_12.apk"
   },
   "etape-pc": {
-   "build": 500,
-   "version": "v0.5.0",
-   "notes": "v0.5.0: raport montaj incape pe A4 (fara randuri goale, semnaturi si antet pe fiecare foaie, luna si nr. raportului in text); sume: intocmire nu primeste nimeni; deserviciu pe luni pliabile, max 3 rapoarte, tiparire luna intreaga, mapa cu grafice scanate cu anunt la fisier nou; campuri dezactivate lizibile.",
-   "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/etape-pc-500/Setup_Etape_v0.5.0.exe",
-   "sha256": "f65ee0c1eb45ff55502748fd1ecf98f4893a9310663632de35711da45c72bbdc",
-   "size": 87593761,
-   "date": "2026-12-17",
-   "file": "Setup_Etape_v0.5.0.exe"
+   "build": 600,
+   "version": "v0.6.0",
+   "notes": "v0.6.0: Programul meu - login si parola, utilizatori cu drepturi pe bife (admin, doar vizualizare), iesire automata dupa inactivitate si inchidere de seara cu avertizare, meniu lateral nou (Etape si rapoarte pliabil, Deserviciu, Sume, Procese verbale), jurnal cu numele utilizatorului.",
+   "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/etape-pc-600/Setup_Etape_v0.6.0.exe",
+   "sha256": "ddbec7129aa7a3c98557ce6691870669bd0b9329bae84b24fac9cc2341aca344",
+   "size": 87615767,
+   "date": "2026-12-18",
+   "file": "Setup_Etape_v0.6.0.exe"
   }
  }
 }
