@@ -45,8 +45,8 @@
    "version": "v0.6.0",
    "notes": "v0.6.0: Programul meu - login si parola, utilizatori cu drepturi pe bife (admin, doar vizualizare), iesire automata dupa inactivitate si inchidere de seara cu avertizare, meniu lateral nou (Etape si rapoarte pliabil, Deserviciu, Sume, Procese verbale), jurnal cu numele utilizatorului.",
    "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/etape-pc-600/Setup_Etape_v0.6.0.exe",
-   "sha256": "ddbec7129aa7a3c98557ce6691870669bd0b9329bae84b24fac9cc2341aca344",
-   "size": 87615767,
+   "sha256": "178e9de54562258e5edf6c503a16b60b8b82ee0e88a1b6016ec7c0289acc370c",
+   "size": 87621384,
    "date": "2026-12-18",
    "file": "Setup_Etape_v0.6.0.exe"
   }
