@@ -41,14 +41,14 @@
    "file": "UA_Docs_12.apk"
   },
   "etape-pc": {
-   "build": 800,
-   "version": "v0.8.0",
-   "notes": "v0.8.0: Procese verbale pe roluri - fiecare vede doar subrubricile lui, un singur tabel pe ani/luni cu butoane pe rand; adaugare obiect nou sau modificare la obiect existent; serviciu PT/PA/BA; coordonatorul si proiectantul pot intoarce la inginer; dublari (administrator); statistica cu cifre.",
-   "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/etape-pc-800/Setup_Etape_v0.8.0.exe",
-   "sha256": "8e934aed2325498c06fba8972618e573900b1eb4643a7db5b68222991654f441",
-   "size": 87783176,
+   "build": 801,
+   "version": "v0.8.1",
+   "notes": "v0.8.1: Dublari mutate in Procese verbale (drept separat in Utilizatori); Sume pe oameni: bife Deserviciu / Montari; la login se vede mapa bazei comune si se poate alege alta (pentru calculatoarele care au pornit cu alta mapa).",
+   "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/etape-pc-801/Setup_Etape_v0.8.1.exe",
+   "sha256": "035322d80002de5deddd0856ea3afa78c49fa23f855641e666a053e01d563b8e",
+   "size": 87768982,
    "date": "2026-12-21",
-   "file": "Setup_Etape_v0.8.0.exe"
+   "file": "Setup_Etape_v0.8.1.exe"
   }
  }
 }
