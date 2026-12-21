@@ -41,14 +41,14 @@
    "file": "UA_Docs_12.apk"
   },
   "etape-pc": {
-   "build": 701,
-   "version": "v0.7.1",
-   "notes": "v0.7.1: Procese verbale mai simple - fiecare vede doar „Ce am de facut”: inginerul bifeaza schitele primite (pe tehnician) si apasa un buton; coordonatorul: Semnez / Trimit la proiectant + actul / Confirm; proiectantul: Am primit lotul, Gata sau Intorc pe fiecare rand.",
-   "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/etape-pc-701/Setup_Etape_v0.7.1.exe",
-   "sha256": "0cd904c516d77990f99d4c10afbc5c9945c6cc38c0fc699c35deb412f6521283",
-   "size": 87731116,
+   "build": 800,
+   "version": "v0.8.0",
+   "notes": "v0.8.0: Procese verbale pe roluri - fiecare vede doar subrubricile lui, un singur tabel pe ani/luni cu butoane pe rand; adaugare obiect nou sau modificare la obiect existent; serviciu PT/PA/BA; coordonatorul si proiectantul pot intoarce la inginer; dublari (administrator); statistica cu cifre.",
+   "url": "https://github.com/lunguilie3-bot/upgraduri/releases/download/etape-pc-800/Setup_Etape_v0.8.0.exe",
+   "sha256": "8e934aed2325498c06fba8972618e573900b1eb4643a7db5b68222991654f441",
+   "size": 87783176,
    "date": "2026-12-21",
-   "file": "Setup_Etape_v0.7.1.exe"
+   "file": "Setup_Etape_v0.8.0.exe"
   }
  }
 }
